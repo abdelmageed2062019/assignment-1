@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkbox Pages</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="group">
+        <label class="checkbox-row">
+          <span>All Pages</span>
+          <input id="all-pages" type="checkbox" />
+        </label>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="group">
+        <label class="checkbox-row">
+          <span>Page 1</span>
+          <input data-page="1" type="checkbox" />
+        </label>
+        <label class="checkbox-row">
+          <span>Page 2</span>
+          <input data-page="2" type="checkbox" />
+        </label>
+        <label class="checkbox-row">
+          <span>Page 3</span>
+          <input data-page="3" type="checkbox" />
+        </label>
+        <label class="checkbox-row">
+          <span>Page 4</span>
+          <input data-page="4" type="checkbox" />
+        </label>
+      </section>
+
+      <div class="divider"></div>
+
+      <div class="actions">
+        <button class="done">Done</button>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
